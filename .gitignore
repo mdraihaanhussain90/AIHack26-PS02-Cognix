@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Model files
+models/*.pkl
+
+# Temporary files
+*.log
+.DS_Store
