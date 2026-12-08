@@ -1,0 +1,51 @@
+{
+    "model": "Calibrated Hist Gradient Boosting",
+    "accuracy": 0.9196136773815912,
+    "roc_auc": 0.7623350079015381,
+    "ks_statistic": 0.38962723143507266,
+    "brier_score": 0.06751626584812381,
+    "log_loss": 0.24485856972976675,
+    "default_rate": 0.08072881945686496,
+    "training_records": 246008,
+    "testing_records": 61503,
+    "input_features": 41,
+    "numeric_features": 32,
+    "categorical_features": 9,
+    "calibration_method": "Sigmoid",
+    "classification_threshold": 0.5,
+    "selected_model": "Hist Gradient Boosting",
+    "validation_model_comparison": [
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.9190595427790966,
+            "roc_auc": 0.7417417509527443,
+            "ks_statistic": 0.3590405562997796,
+            "brier_score": 0.06909030009629329,
+            "log_loss": 0.25127435504918594
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.9192709180189262,
+            "roc_auc": 0.7449844046019576,
+            "ks_statistic": 0.3664333426473419,
+            "brier_score": 0.06923781864710549,
+            "log_loss": 0.25265640408678847
+        },
+        {
+            "model": "Extra Trees",
+            "accuracy": 0.9192709180189262,
+            "roc_auc": 0.7320527025756342,
+            "ks_statistic": 0.3493049574732414,
+            "brier_score": 0.07050607897484341,
+            "log_loss": 0.258658074081026
+        },
+        {
+            "model": "Hist Gradient Boosting",
+            "accuracy": 0.9197912263015837,
+            "roc_auc": 0.7558987019898615,
+            "ks_statistic": 0.3806883677544641,
+            "brier_score": 0.06819208441723296,
+            "log_loss": 0.24733688791356778
+        }
+    ]
+}

@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.pyc
@@ -7,12 +8,9 @@ venv/
 # IDE
 .vscode/
 
-# Dataset files
+# Dataset files (keep local)
 data/raw/
 data/processed/
-
-# Model files
-models/*.pkl
 
 # Temporary files
 *.log
